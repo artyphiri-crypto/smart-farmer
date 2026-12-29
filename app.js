@@ -95,7 +95,7 @@ function renderMarket() {
           <p class="text-xs text-slate-500">30d Forecast: ${item.forecast}</p>
         </div>
         <div class="text-right">
-          <p class="font-extrabold text-[#0f294a] text-sm">${item.benchmark}</p>
+          <p class="font-extrabold text-[#064e3b] text-sm">${item.benchmark}</p>
           <span class="text-xs font-semibold ${item.shift.startsWith("-") ? "text-rose-600" : "text-emerald-700"}">${item.shift}</span>
         </div>
       </div>
@@ -104,9 +104,9 @@ function renderMarket() {
 
   if (marketTableBody) {
     marketTableBody.innerHTML = marketBenchmarks.map(item => `
-      <tr class="border-t border-slate-200 hover:bg-sky-50/50">
+      <tr class="border-t border-slate-200 hover:bg-emerald-50/60">
         <td class="py-3.5 px-4">
-          <p class="font-bold text-[#0f294a]">${item.crop}</p>
+          <p class="font-bold text-[#064e3b]">${item.crop}</p>
           <p class="text-xs text-slate-500">${item.hub}</p>
         </td>
         <td class="py-3.5 px-4 font-semibold text-slate-800 whitespace-nowrap">${item.benchmark}</td>
@@ -160,7 +160,7 @@ function renderMachines() {
       <article class="bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-sm hover:shadow-xl transition flex flex-col">
         <div class="relative h-56 bg-slate-100 overflow-hidden">
           <img src="${machine.image}" alt="${machine.name}" class="w-full h-full object-cover transition duration-300 hover:scale-105" />
-          <span class="absolute top-3 left-3 bg-[#0f294a]/95 text-sky-300 text-xs font-bold px-3 py-1 rounded-full">${machine.category}</span>
+          <span class="absolute top-3 left-3 bg-[#064e3b]/95 text-emerald-200 text-xs font-bold px-3 py-1 rounded-full">${machine.category}</span>
         </div>
         <div class="p-5 flex-1 flex flex-col">
           <h3 class="text-lg font-extrabold text-forest-900 leading-snug">${machine.name}</h3>

@@ -1,26 +1,26 @@
 .cat-btn {
   background-color: #ffffff;
-  color: #0f294a;
-  border-color: #e2e8f0;
+  color: #064e3b;
+  border-color: #d1fae5;
 }
 
 .cat-btn:hover {
-  border-color: #0ea5e9;
-  background-color: #f0f9ff;
+  border-color: #10b981;
+  background-color: #ecfdf5;
 }
 
 .cat-btn.active {
-  background: linear-gradient(135deg, #0d2e16 0%, #0f294a 100%);
-  border-color: #0f294a;
+  background: linear-gradient(135deg, #064e3b 0%, #047857 100%);
+  border-color: #064e3b;
   color: #ffffff;
 }
 
 .cat-btn.active i {
-  color: #65d030;
+  color: #a7f3d0;
 }
 
 .option-btn.selected {
-  background-color: #0f294a;
-  color: #65d030;
-  border-color: #0f294a;
+  background-color: #064e3b;
+  color: #a7f3d0;
+  border-color: #064e3b;
 }
