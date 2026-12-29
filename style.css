@@ -1,0 +1,25 @@
+.cat-btn {
+  background-color: #ffffff;
+  color: #1f2937;
+}
+
+.cat-btn:hover {
+  border-color: #65d030;
+  background-color: #f3fce8;
+}
+
+.cat-btn.active {
+  background-color: #0d2e16;
+  border-color: #0d2e16;
+  color: #ffffff;
+}
+
+.cat-btn.active i {
+  color: #84e046;
+}
+
+.option-btn.selected {
+  background-color: #0d2e16;
+  color: #84e046;
+  border-color: #0d2e16;
+}
