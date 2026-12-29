@@ -7,7 +7,7 @@ const machines = [
     category: "Tractors",
     specs: "150 HP • 4WD • Heavy Drawbar & PTO",
     description: "Equipped with dual rear wheels and heavy ballasting. Built for continuous deep tillage, ripping, disk harrowing, and hauling heavy trailers across estates.",
-    image: "https://images.unsplash.com/photo-1592982537447-7440770cbfc9?auto=format&fit=crop&w=800&q=80"
+    image: "https://imageshttps://pin.it/ynoTRzQq6.unsplash.com/photo-1592982537447-7440770cbfc9?auto=format&fit=crop&w=800&q=80"
   },
   {
     id: 2,
