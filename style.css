@@ -1,6 +1,7 @@
 .cat-btn {
   background-color: #ffffff;
-  color: #1e293b;
+  color: #0f294a;
+  border-color: #e2e8f0;
 }
 
 .cat-btn:hover {
@@ -9,17 +10,17 @@
 }
 
 .cat-btn.active {
-  background-color: #0f294a;
+  background: linear-gradient(135deg, #0d2e16 0%, #0f294a 100%);
   border-color: #0f294a;
   color: #ffffff;
 }
 
 .cat-btn.active i {
-  color: #38bdf8;
+  color: #65d030;
 }
 
 .option-btn.selected {
   background-color: #0f294a;
-  color: #38bdf8;
+  color: #65d030;
   border-color: #0f294a;
 }
