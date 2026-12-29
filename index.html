@@ -3,24 +3,15 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Smart Farmer | Heavy Machinery & Agribusiness Consultancy</title>
+  <title>Smart Farmer | Heavy Machinery & Agribusiness Advisory</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = {
       theme: {
         extend: {
           colors: {
-            forest: {
-              900: '#071f0e',
-              800: '#0d2e16',
-              700: '#164222',
-              600: '#1d542b',
-            },
-            limebrand: {
-              400: '#84e046',
-              500: '#65d030',
-              600: '#4eb31f',
-            }
+            forest: { 900: '#064e3b', 800: '#065f46', 700: '#047857', 600: '#059669' },
+            limebrand: { 400: '#6ee7b7', 500: '#10b981', 600: '#059669' }
           }
         }
       }
@@ -29,241 +20,246 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
   <link rel="stylesheet" href="style.css" />
 </head>
-<body class="bg-gray-50 text-gray-800 antialiased">
+<body class="bg-white text-slate-800 antialiased">
 
-  <header class="sticky top-0 z-40 bg-forest-900/95 backdrop-blur border-b border-forest-700">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
-      <a href="#" class="flex items-center gap-2.5 text-white font-bold text-xl tracking-tight">
-        <span class="w-9 h-9 rounded-lg bg-limebrand-500 text-forest-900 flex items-center justify-center">
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-emerald-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+      <a href="#" class="flex items-center gap-2.5 text-forest-900 font-extrabold text-xl tracking-tight">
+        <span class="w-9 h-9 rounded-lg bg-forest-900 text-limebrand-400 flex items-center justify-center">
           <i class="fa-solid fa-tractor"></i>
         </span>
-        <span>Smart <span class="text-limebrand-400">Farmer</span></span>
+        <span>Smart <span class="text-forest-600">Farmer</span></span>
       </a>
-
-      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-gray-200">
-        <a href="#machinery" class="hover:text-limebrand-400 transition">Machinery</a>
-        <a href="#categories" class="hover:text-limebrand-400 transition">Categories</a>
-        <a href="#consulting" class="hover:text-limebrand-400 transition flex items-center gap-1.5 text-limebrand-400 font-semibold">
-          <i class="fa-solid fa-seedling"></i> Agribusiness Consultancy
-        </a>
-        <a href="#how-it-works" class="hover:text-limebrand-400 transition">How It Works</a>
+      <nav class="hidden lg:flex items-center gap-6 text-sm font-semibold text-slate-700">
+        <a href="#machinery" class="hover:text-forest-700">Machinery</a>
+        <a href="#markets" class="hover:text-forest-700">Market Pulse</a>
+        <a href="#calculator" class="hover:text-forest-700">Margin Calculator</a>
+        <a href="#consulting" class="hover:text-forest-700">Consultancy</a>
+        <a href="#packages" class="hover:text-forest-700">Packages</a>
       </nav>
-
-      <a href="https://wa.me/265998717254?text=Hello%20Smart%20Farmer%2C%20I%20would%20like%20to%20enquire%20about%20machinery%20or%20agribusiness%20consultancy."
-         target="_blank"
-         class="inline-flex items-center gap-2 bg-limebrand-500 hover:bg-limebrand-400 text-forest-900 font-bold text-sm px-4 py-2 rounded-full transition shadow-sm">
-        <i class="fa-brands fa-whatsapp text-lg"></i>
-        <span>Chat on WhatsApp</span>
+      <a href="https://wa.me/265998717254?text=Hello%20Smart%20Farmer%2C%20I%20would%20like%20to%20enquire." target="_blank" rel="noopener"
+         class="bg-forest-900 hover:bg-forest-700 text-white font-bold text-sm px-4 py-2 rounded-full transition inline-flex items-center gap-2">
+        <i class="fa-brands fa-whatsapp text-limebrand-400 text-base"></i>
+        <span>Get Advisory</span>
       </a>
     </div>
   </header>
 
-  <section class="relative bg-gradient-to-br from-forest-900 via-[#064e3b] to-forest-800 text-white overflow-hidden">
-    <div class="absolute inset-0 bg-[radial-gradient(circle_at_top_right,_rgba(56,189,248,0.18),_transparent_55%)]"></div>
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-24 grid lg:grid-cols-2 gap-10 items-center relative z-10">
-      <div>
-        <span class="inline-flex items-center gap-2 bg-forest-700/80 border border-limebrand-500/30 text-limebrand-400 text-xs font-semibold px-3 py-1 rounded-full mb-5">
-          <i class="fa-solid fa-circle-check"></i> Heavy Farm Machinery & Agribusiness Consultancy
+  <section class="bg-gradient-to-br from-forest-900 via-forest-800 to-emerald-950 text-white py-16 lg:py-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-10 items-center">
+      <div class="lg:col-span-7">
+        <span class="inline-flex items-center gap-2 bg-white/10 border border-emerald-300/30 text-emerald-100 text-xs font-semibold px-3 py-1 rounded-full mb-5">
+          <i class="fa-solid fa-seedling text-limebrand-400"></i> Mechanisation + Market Intelligence
         </span>
-        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-tight tracking-tight">
-          Farming Starts <span class="text-limebrand-400">Here.</span>
+        <h1 class="text-4xl sm:text-5xl font-extrabold leading-tight">
+          Heavy Machinery &amp; <span class="text-limebrand-400">Agribusiness</span> Strategy.
         </h1>
-        <p class="mt-5 text-gray-300 text-lg max-w-xl leading-relaxed">
-          Hire or buy heavy-duty tractors, excavators, planters, and combine harvesters. Plus, partner with our expert <strong>Agribusiness Management Consultancy</strong> to scale your yield, operations, and farm profitability.
+        <p class="mt-4 text-emerald-50/90 text-base sm:text-lg max-w-2xl">
+          Hire or buy tractors, excavators, planters, and harvesters—paired with Malawi market benchmarks, enterprise margin modelling, and WhatsApp advisory.
         </p>
-        <div class="mt-8 flex flex-wrap gap-4">
-          <a href="#machinery" class="bg-limebrand-500 hover:bg-limebrand-400 text-forest-900 font-bold px-6 py-3.5 rounded-full transition inline-flex items-center gap-2">
-            Explore Machinery <i class="fa-solid fa-arrow-right"></i>
+        <div class="mt-7 flex flex-wrap gap-3">
+          <a href="#calculator" class="bg-limebrand-500 hover:bg-limebrand-400 text-forest-900 font-bold px-5 py-3 rounded-xl text-sm transition">
+            Calculate Enterprise Margin
           </a>
-          <a href="#consulting" class="bg-forest-700 hover:bg-forest-600 border border-forest-600 text-limebrand-400 font-bold px-6 py-3.5 rounded-full transition inline-flex items-center gap-2">
-            <i class="fa-solid fa-seedling"></i> Agribusiness Advisory
+          <a href="#machinery" class="bg-white/10 hover:bg-white/20 border border-white/25 text-white font-bold px-5 py-3 rounded-xl text-sm transition">
+            Browse Machinery Fleet
           </a>
         </div>
       </div>
 
-      <div class="relative">
-        <div class="rounded-3xl overflow-hidden border border-forest-700 shadow-2xl bg-forest-800">
-          <img src="https://images.unsplash.com/photo-1592982537447-7440770cbfc9?auto=format&fit=crop&w=1000&q=80"
-               alt="Heavy Farm Tractor in field"
-               class="w-full h-72 sm:h-96 object-cover" />
-          <div class="p-5 flex items-center justify-between bg-forest-800/95">
-            <div>
-              <p class="text-xs uppercase tracking-wider text-limebrand-400 font-semibold">Machinery & Advisory</p>
-              <p class="text-lg font-bold text-white">Full-Spectrum Farming Solutions</p>
-            </div>
-            <span class="bg-limebrand-500/20 text-limebrand-400 text-xs font-bold px-3 py-1.5 rounded-full">
-              Malawi-Wide
-            </span>
+      <div class="lg:col-span-5 bg-white text-slate-800 rounded-2xl p-5 shadow-2xl border border-emerald-100">
+        <div class="flex items-center justify-between mb-2">
+          <div>
+            <p class="text-xs font-bold uppercase tracking-wider text-forest-800">Weekly Market Pulse</p>
+            <p class="text-xs text-slate-500">Malawi Wholesale &amp; 30d Outlook</p>
           </div>
+          <span class="text-[11px] font-bold bg-emerald-50 text-forest-800 px-2.5 py-1 rounded-full">INDEX</span>
         </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="categories" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 -mt-8 relative z-20">
-    <div class="bg-white rounded-2xl shadow-lg border border-gray-100 p-4 sm:p-6">
-      <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-3" id="category-buttons">
-        <button data-category="all" class="cat-btn active flex flex-col items-center gap-2 p-3 rounded-xl border border-gray-200 transition">
-          <i class="fa-solid fa-border-all text-xl text-forest-800"></i>
-          <span class="text-xs sm:text-sm font-semibold">All Machines</span>
-        </button>
-        <button data-category="Tractors" class="cat-btn flex flex-col items-center gap-2 p-3 rounded-xl border border-gray-200 transition">
-          <i class="fa-solid fa-tractor text-xl text-forest-800"></i>
-          <span class="text-xs sm:text-sm font-semibold">Tractors</span>
-        </button>
-        <button data-category="Excavators" class="cat-btn flex flex-col items-center gap-2 p-3 rounded-xl border border-gray-200 transition">
-          <i class="fa-solid fa-truck-monster text-xl text-forest-800"></i>
-          <span class="text-xs sm:text-sm font-semibold">Excavators</span>
-        </button>
-        <button data-category="Harvesters" class="cat-btn flex flex-col items-center gap-2 p-3 rounded-xl border border-gray-200 transition">
-          <i class="fa-solid fa-wheat-awn text-xl text-forest-800"></i>
-          <span class="text-xs sm:text-sm font-semibold">Harvesters</span>
-        </button>
-        <button data-category="Planters" class="cat-btn flex flex-col items-center gap-2 p-3 rounded-xl border border-gray-200 transition">
-          <i class="fa-solid fa-seedling text-xl text-forest-800"></i>
-          <span class="text-xs sm:text-sm font-semibold">Planters</span>
-        </button>
+        <div id="hero-pulse"></div>
+        <a href="#markets" class="mt-3 inline-flex items-center gap-1.5 text-xs font-bold text-forest-800 hover:underline">
+          Open Full Price &amp; Forecast Board <i class="fa-solid fa-arrow-right"></i>
+        </a>
       </div>
     </div>
   </section>
 
   <section id="machinery" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
-    <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
-      <div>
-        <h2 class="text-3xl font-extrabold text-forest-900">Our Heavy Machinery Fleet</h2>
-        <p class="text-gray-600 mt-1">Browse our real-world machinery. Choose <strong>Hire</strong> or <strong>Buy</strong>, then connect directly on WhatsApp.</p>
-      </div>
-
-      <div class="relative w-full md:w-72">
-        <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-1/2 -translate-y-1/2 text-gray-400"></i>
-        <input id="search-input"
-               type="text"
-               placeholder="Search tractors, excavators..."
-               class="w-full pl-10 pr-4 py-2.5 rounded-xl border border-gray-300 focus:outline-none focus:ring-2 focus:ring-limebrand-500 bg-white text-sm" />
+    <div class="bg-emerald-50/60 rounded-2xl border border-emerald-100 p-4 mb-10">
+      <div class="grid grid-cols-2 sm:grid-cols-5 gap-3">
+        <button data-category="all" class="cat-btn active p-3 rounded-xl border text-xs sm:text-sm font-bold flex items-center justify-center gap-2"><i class="fa-solid fa-border-all"></i>All</button>
+        <button data-category="Tractors" class="cat-btn p-3 rounded-xl border text-xs sm:text-sm font-bold flex items-center justify-center gap-2"><i class="fa-solid fa-tractor"></i>Tractors</button>
+        <button data-category="Excavators" class="cat-btn p-3 rounded-xl border text-xs sm:text-sm font-bold flex items-center justify-center gap-2"><i class="fa-solid fa-truck-monster"></i>Excavators</button>
+        <button data-category="Harvesters" class="cat-btn p-3 rounded-xl border text-xs sm:text-sm font-bold flex items-center justify-center gap-2"><i class="fa-solid fa-wheat-awn"></i>Harvesters</button>
+        <button data-category="Planters" class="cat-btn p-3 rounded-xl border text-xs sm:text-sm font-bold flex items-center justify-center gap-2"><i class="fa-solid fa-seedling"></i>Planters</button>
       </div>
     </div>
 
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+      <div>
+        <h2 class="text-3xl font-extrabold text-forest-900">Heavy Machinery Fleet</h2>
+        <p class="text-slate-600 mt-1">Toggle <strong>Hire</strong> or <strong>Buy</strong> and route directly to WhatsApp.</p>
+      </div>
+      <input id="search-input" type="text" placeholder="Search machines..." class="w-full md:w-72 px-4 py-2.5 rounded-xl border border-emerald-200 bg-white text-sm" />
+    </div>
     <div id="machine-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
   </section>
 
-  <section id="consulting" class="bg-gradient-to-br from-[#064e3b] via-forest-900 to-forest-800 text-white py-20 relative overflow-hidden">
-    <div class="absolute inset-0 bg-[radial-gradient(circle_at_bottom_left,_rgba(56,189,248,0.12),_transparent_45%)]"></div>
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-      <div class="max-w-3xl mx-auto text-center mb-14">
-        <span class="inline-flex items-center gap-1.5 bg-limebrand-500/10 border border-limebrand-500/30 text-limebrand-400 text-xs font-semibold px-3 py-1 rounded-full mb-3">
-          <i class="fa-solid fa-seedling"></i> Expert Management Advisory
-        </span>
-        <h2 class="text-3xl sm:text-4xl font-extrabold text-white">Agribusiness Management Consultancy</h2>
-        <p class="text-gray-300 mt-4 text-base sm:text-lg">
-          We help commercial farmers, estate owners, and agricultural enterprises optimise operations, select the right machinery, manage farm economics, and maximise yield.
-        </p>
+  <section id="markets" class="bg-emerald-50/40 border-y border-emerald-100 py-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <p class="text-xs font-bold uppercase tracking-wider text-forest-700">Market Intelligence</p>
+      <h2 class="text-3xl font-extrabold text-forest-900 mt-1">Agricultural Market Prices &amp; Forecasts</h2>
+      <div class="mt-6 overflow-x-auto rounded-2xl border border-emerald-100">
+        <table class="w-full text-left text-sm">
+          <thead class="bg-forest-900 text-white text-xs uppercase">
+            <tr>
+              <th class="py-3 px-4">Commodity</th>
+              <th class="py-3 px-4">Benchmark</th>
+              <th class="py-3 px-4">Shift</th>
+              <th class="py-3 px-4">30-Day Forecast</th>
+              <th class="py-3 px-4">Action Note</th>
+            </tr>
+          </thead>
+          <tbody id="market-table-body" class="bg-white"></tbody>
+        </table>
       </div>
+    </div>
+  </section>
 
-      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
-        <div class="bg-forest-800/80 border border-forest-700/60 rounded-2xl p-6 hover:border-limebrand-500/40 transition">
-          <div class="w-12 h-12 rounded-xl bg-limebrand-500/10 text-limebrand-400 flex items-center justify-center text-xl mb-5 border border-limebrand-500/20">
-            <i class="fa-solid fa-chart-line"></i>
-          </div>
-          <h3 class="text-xl font-bold mb-2.5">Farm Strategy & Feasibility</h3>
-          <p class="text-gray-300 text-sm leading-relaxed mb-4">
-            Crop planning, soil & input strategies, resource budgeting, and market-readiness plans tailored for Malawian agro-ecological zones.
-          </p>
-          <a href="https://wa.me/265998717254?text=Hello%20Smart%20Farmer%2C%20I%20am%20interested%20in%20Farm%20Strategy%20%26%20Feasibility%20consultancy%20services."
-             target="_blank"
-             class="inline-flex items-center gap-1.5 text-limebrand-400 text-sm font-bold hover:underline">
-            Request Advisory <i class="fa-solid fa-arrow-right text-xs"></i>
-          </a>
-        </div>
-
-        <div class="bg-forest-800/80 border border-forest-700/60 rounded-2xl p-6 hover:border-limebrand-500/40 transition">
-          <div class="w-12 h-12 rounded-xl bg-limebrand-500/10 text-limebrand-400 flex items-center justify-center text-xl mb-5 border border-limebrand-500/20">
-            <i class="fa-solid fa-gears"></i>
-          </div>
-          <h3 class="text-xl font-bold mb-2.5">Mechanisation & Fleet Advisory</h3>
-          <p class="text-gray-300 text-sm leading-relaxed mb-4">
-            Determine exact equipment specifications needed for your acreage. Match tractor horsepower, implements, and fuel plans to your soil.
-          </p>
-          <a href="https://wa.me/265998717254?text=Hello%20Smart%20Farmer%2C%20I%20am%20interested%20in%20Mechanisation%20%26%20Fleet%20Advisory%20consultancy%20services."
-             target="_blank"
-             class="inline-flex items-center gap-1.5 text-limebrand-400 text-sm font-bold hover:underline">
-            Request Advisory <i class="fa-solid fa-arrow-right text-xs"></i>
-          </a>
-        </div>
-
-        <div class="bg-forest-800/80 border border-forest-700/60 rounded-2xl p-6 hover:border-limebrand-500/40 transition">
-          <div class="w-12 h-12 rounded-xl bg-limebrand-500/10 text-limebrand-400 flex items-center justify-center text-xl mb-5 border border-limebrand-500/20">
-            <i class="fa-solid fa-money-bill-trend-up"></i>
-          </div>
-          <h3 class="text-xl font-bold mb-2.5">Operational Efficiency & ROI</h3>
-          <p class="text-gray-300 text-sm leading-relaxed mb-4">
-            Post-harvest loss reduction, supply chain linkages, irrigation economic modelling, and operating cost audits to drive profit.
-          </p>
-          <a href="https://wa.me/265998717254?text=Hello%20Smart%20Farmer%2C%20I%20am%20interested%20in%20Operational%20Efficiency%20%26%20ROI%20consultancy%20services."
-             target="_blank"
-             class="inline-flex items-center gap-1.5 text-limebrand-400 text-sm font-bold hover:underline">
-            Request Advisory <i class="fa-solid fa-arrow-right text-xs"></i>
-          </a>
-        </div>
+  <section id="calculator" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+    <div class="flex flex-wrap items-end justify-between gap-4 mb-8">
+      <div>
+        <p class="text-xs font-bold uppercase tracking-wider text-forest-700">Enterprise Budgeting Tool</p>
+        <h2 class="text-3xl font-extrabold text-forest-900">Gross Margin &amp; Break-Even Calculator</h2>
       </div>
+      <div class="flex flex-wrap gap-2">
+        <button type="button" onclick="applyPreset('maize')" class="px-3 py-1.5 rounded-full text-xs font-bold bg-forest-900 text-white">Preset: Maize (2 ha)</button>
+        <button type="button" onclick="applyPreset('soya')" class="px-3 py-1.5 rounded-full text-xs font-bold bg-forest-700 text-white">Preset: Soya (3 ha)</button>
+        <button type="button" onclick="applyPreset('nuts')" class="px-3 py-1.5 rounded-full text-xs font-bold bg-emerald-50 text-forest-900 border border-emerald-200">Preset: Groundnuts (1.5 ha)</button>
+      </div>
+    </div>
 
-      <div class="mt-12 bg-forest-800 border border-forest-700 rounded-2xl p-6 sm:p-8 flex flex-col md:flex-row items-center justify-between gap-6">
+    <div class="grid lg:grid-cols-12 gap-6">
+      <div class="lg:col-span-7 bg-white rounded-2xl border border-emerald-100 p-6 grid sm:grid-cols-2 gap-4 shadow-sm">
+        <div class="sm:col-span-2">
+          <label class="block text-xs font-bold text-slate-600 mb-1">Enterprise / Crop</label>
+          <input id="calc-crop" type="text" value="White Maize" class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm" />
+        </div>
         <div>
-          <h4 class="text-xl font-bold text-white mb-1">Need a Custom Agribusiness Consultation?</h4>
-          <p class="text-gray-300 text-sm max-w-xl">
-            Talk to our agribusiness manager directly. We analyse your farm operations, machinery needs, and crop cycles to maximise your production ROI.
-          </p>
+          <label class="block text-xs font-bold text-slate-600 mb-1">Land Area (ha)</label>
+          <input id="calc-ha" type="number" step="0.5" value="2" class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm" />
         </div>
-        <a href="https://wa.me/265998717254?text=Hello%20Smart%20Farmer%2C%20I%20would%20like%20to%20schedule%20an%20agribusiness%20management%20consultation."
-           target="_blank"
-           class="w-full md:w-auto bg-limebrand-500 hover:bg-limebrand-400 text-forest-900 font-bold px-6 py-3.5 rounded-xl transition inline-flex items-center justify-center gap-2 whitespace-nowrap shadow-md">
-          <i class="fa-brands fa-whatsapp text-lg"></i>
-          Book Consultancy Session
+        <div>
+          <label class="block text-xs font-bold text-slate-600 mb-1">Expected Yield (kg/ha)</label>
+          <input id="calc-yield" type="number" value="2800" class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm" />
+        </div>
+        <div>
+          <label class="block text-xs font-bold text-slate-600 mb-1">Inputs &amp; Labour / ha (MWK)</label>
+          <input id="calc-input" type="number" value="950000" class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm" />
+        </div>
+        <div>
+          <label class="block text-xs font-bold text-slate-600 mb-1">Selling Price / kg (MWK)</label>
+          <input id="calc-price" type="number" value="850" class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm" />
+        </div>
+        <div class="sm:col-span-2">
+          <label class="block text-xs font-bold text-slate-600 mb-1">Post-Harvest &amp; Transport (MWK)</label>
+          <input id="calc-post" type="number" value="180000" class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm" />
+        </div>
+        <div class="sm:col-span-2">
+          <button id="calc-run-btn" type="button" class="w-full bg-forest-900 hover:bg-forest-700 text-white font-bold py-3 rounded-xl text-sm transition">
+            Calculate Gross Margin
+          </button>
+        </div>
+      </div>
+
+      <div class="lg:col-span-5 bg-gradient-to-br from-forest-900 to-forest-700 text-white rounded-2xl p-6 flex flex-col justify-between">
+        <div>
+          <p class="text-xs uppercase tracking-wider text-limebrand-400 font-bold">Projected Enterprise Summary</p>
+          <div class="mt-4 space-y-2.5 text-sm">
+            <div class="flex justify-between"><span class="text-emerald-100">Total Output</span><span id="res-output" class="font-bold">5,600 kg</span></div>
+            <div class="flex justify-between"><span class="text-emerald-100">Gross Revenue</span><span id="res-revenue" class="font-bold">MWK 4,760,000</span></div>
+            <div class="flex justify-between"><span class="text-emerald-100">Variable &amp; Logistics Cost</span><span id="res-cost" class="font-bold">MWK 2,080,000</span></div>
+            <div class="flex justify-between"><span class="text-emerald-100">Break-Even Yield</span><span id="res-breakeven" class="font-bold text-limebrand-400">2,448 kg</span></div>
+          </div>
+          <div class="mt-5 pt-4 border-t border-white/15">
+            <p class="text-xs text-emerald-100">Net Gross Margin</p>
+            <p id="res-margin" class="text-3xl font-extrabold text-limebrand-400">MWK 2,680,000</p>
+            <p id="res-ratio" class="text-xs text-emerald-100 mt-1">Gross Margin Ratio: 56.3%</p>
+          </div>
+        </div>
+        <a id="calc-whatsapp-btn" href="#" target="_blank" rel="noopener" class="mt-6 w-full bg-limebrand-500 hover:bg-limebrand-400 text-forest-900 font-bold py-3 rounded-xl text-sm text-center transition">
+          Discuss These Numbers With an Advisor
         </a>
       </div>
     </div>
   </section>
 
-  <section id="how-it-works" class="bg-forest-900 text-white py-16 border-t border-forest-800">
+  <section id="consulting" class="bg-emerald-50/40 border-y border-emerald-100 py-16">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="text-center max-w-2xl mx-auto mb-12">
-        <h2 class="text-3xl font-extrabold">How It Works</h2>
-        <p class="text-gray-300 mt-2">Connecting Malawian farmers with heavy equipment and professional agronomic expertise.</p>
+      <div class="text-center max-w-2xl mx-auto mb-10">
+        <p class="text-xs font-bold uppercase tracking-wider text-forest-700">Advisory Pillars</p>
+        <h2 class="text-3xl font-extrabold text-forest-900 mt-1">Specialised Agribusiness Consultancy</h2>
       </div>
-      <div class="grid md:grid-cols-3 gap-6">
-        <div class="bg-forest-800 border border-forest-700 rounded-2xl p-6">
-          <div class="w-11 h-11 rounded-xl bg-limebrand-500 text-forest-900 font-extrabold flex items-center justify-center mb-4">1</div>
-          <h3 class="text-lg font-bold mb-2">Select Machine or Advisory</h3>
-          <p class="text-gray-300 text-sm">Browse our real machinery fleet for hire or purchase, or choose an agribusiness advisory service.</p>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        <div class="bg-white rounded-2xl border border-emerald-100 p-5 flex flex-col">
+          <h3 class="font-extrabold text-forest-900 text-lg">Agribusiness Management</h3>
+          <p class="text-xs text-slate-600 mt-2 flex-1">Enterprise budgeting, gross margin optimisation, feasibility studies, and co-op governance.</p>
+          <a href="https://wa.me/265998717254?text=Request%20Consultant%3A%20Agribusiness%20Management" target="_blank" rel="noopener" class="mt-4 text-center py-2.5 rounded-xl bg-emerald-50 hover:bg-forest-900 hover:text-white text-forest-900 text-xs font-bold transition">Request Consultant</a>
         </div>
-        <div class="bg-forest-800 border border-forest-700 rounded-2xl p-6">
-          <div class="w-11 h-11 rounded-xl bg-limebrand-500 text-forest-900 font-extrabold flex items-center justify-center mb-4">2</div>
-          <h3 class="text-lg font-bold mb-2">Choose Hire, Buy, or Consult</h3>
-          <p class="text-gray-300 text-sm">Toggle between renting equipment or buying outright, or select your target consultancy area.</p>
+        <div class="bg-white rounded-2xl border border-emerald-100 p-5 flex flex-col">
+          <h3 class="font-extrabold text-forest-900 text-lg">Sales &amp; Agro-Marketing</h3>
+          <p class="text-xs text-slate-600 mt-2 flex-1">Off-taker linkage, export readiness, pricing strategy, and B2B contracting.</p>
+          <a href="https://wa.me/265998717254?text=Request%20Consultant%3A%20Sales%20%26%20Agro-Marketing" target="_blank" rel="noopener" class="mt-4 text-center py-2.5 rounded-xl bg-emerald-50 hover:bg-forest-900 hover:text-white text-forest-900 text-xs font-bold transition">Request Consultant</a>
         </div>
-        <div class="bg-forest-800 border border-forest-700 rounded-2xl p-6">
-          <div class="w-11 h-11 rounded-xl bg-limebrand-500 text-forest-900 font-extrabold flex items-center justify-center mb-4">3</div>
-          <h3 class="text-lg font-bold mb-2">Connect Directly on WhatsApp</h3>
-          <p class="text-gray-300 text-sm">Your selection triggers a pre-filled WhatsApp enquiry to discuss logistics, rates, and schedule your farm visit.</p>
+        <div class="bg-white rounded-2xl border border-emerald-100 p-5 flex flex-col">
+          <h3 class="font-extrabold text-forest-900 text-lg">Business Development</h3>
+          <p class="text-xs text-slate-600 mt-2 flex-1">Bankable business plans, grant proposals, investor decks, and SME scaling.</p>
+          <a href="https://wa.me/265998717254?text=Request%20Consultant%3A%20Business%20Development" target="_blank" rel="noopener" class="mt-4 text-center py-2.5 rounded-xl bg-emerald-50 hover:bg-forest-900 hover:text-white text-forest-900 text-xs font-bold transition">Request Consultant</a>
+        </div>
+        <div class="bg-white rounded-2xl border border-emerald-100 p-5 flex flex-col">
+          <h3 class="font-extrabold text-forest-900 text-lg">Supply Chain &amp; Logistics</h3>
+          <p class="text-xs text-slate-600 mt-2 flex-1">Post-harvest loss reduction, aggregation hubs, cold-chain, and traceability.</p>
+          <a href="https://wa.me/265998717254?text=Request%20Consultant%3A%20Supply%20Chain%20%26%20Logistics" target="_blank" rel="noopener" class="mt-4 text-center py-2.5 rounded-xl bg-emerald-50 hover:bg-forest-900 hover:text-white text-forest-900 text-xs font-bold transition">Request Consultant</a>
         </div>
       </div>
     </div>
   </section>
 
-  <footer class="bg-forest-900 border-t border-forest-700 text-gray-400 py-8">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm">
+  <section id="packages" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+    <h2 class="text-3xl font-extrabold text-forest-900 text-center mb-10">Advisory Packages &amp; Subscriptions</h2>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+      <div class="bg-white rounded-2xl border border-emerald-100 p-6 flex flex-col">
+        <span class="text-[11px] font-bold text-forest-700 uppercase">Weekly Brief</span>
+        <h3 class="font-extrabold text-lg mt-1">Trader Market Brief</h3>
+        <p class="text-2xl font-extrabold text-forest-900 mt-2">MWK 15,000<span class="text-xs font-normal text-slate-500">/mo</span></p>
+        <a href="https://wa.me/265998717254?text=Interested%20in%20Trader%20Market%20Brief%20(MWK%2015%2C000)" target="_blank" rel="noopener" class="mt-auto pt-5 block text-center bg-forest-900 text-white text-xs font-bold py-2.5 rounded-xl">Subscribe via WhatsApp</a>
+      </div>
+      <div class="bg-white rounded-2xl border border-emerald-100 p-6 flex flex-col">
+        <span class="text-[11px] font-bold text-forest-700 uppercase">Audit</span>
+        <h3 class="font-extrabold text-lg mt-1">Enterprise Margin Pack</h3>
+        <p class="text-2xl font-extrabold text-forest-900 mt-2">MWK 55,000<span class="text-xs font-normal text-slate-500">/ent</span></p>
+        <a href="https://wa.me/265998717254?text=Request%20Enterprise%20Margin%20Pack%20(MWK%2055%2C000)" target="_blank" rel="noopener" class="mt-auto pt-5 block text-center bg-forest-700 text-white text-xs font-bold py-2.5 rounded-xl">Request Margin Pack</a>
+      </div>
+      <div class="bg-forest-900 text-white rounded-2xl border-2 border-limebrand-500 p-6 flex flex-col shadow-lg">
+        <span class="text-[11px] font-bold text-limebrand-400 uppercase">Most Popular</span>
+        <h3 class="font-extrabold text-lg mt-1">Off-Taker Readiness</h3>
+        <p class="text-2xl font-extrabold text-white mt-2">MWK 120,000<span class="text-xs font-normal text-emerald-100">/proj</span></p>
+        <a href="https://wa.me/265998717254?text=Book%20Off-Taker%20Readiness%20Pack%20(MWK%20120%2C000)" target="_blank" rel="noopener" class="mt-auto pt-5 block text-center bg-limebrand-500 text-forest-900 text-xs font-bold py-2.5 rounded-xl">Book Off-Taker Pack</a>
+      </div>
+      <div class="bg-white rounded-2xl border border-emerald-100 p-6 flex flex-col">
+        <span class="text-[11px] font-bold text-forest-700 uppercase">Finance</span>
+        <h3 class="font-extrabold text-lg mt-1">Bankable Business Plan</h3>
+        <p class="text-2xl font-extrabold text-forest-900 mt-2">MWK 280,000+<span class="text-xs font-normal text-slate-500">/plan</span></p>
+        <a href="https://wa.me/265998717254?text=Request%20Bankable%20Business%20Plan%20quote" target="_blank" rel="noopener" class="mt-auto pt-5 block text-center bg-forest-700 text-white text-xs font-bold py-2.5 rounded-xl">Request Quote</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="bg-forest-900 text-emerald-100 py-8 text-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
       <p>&copy; <span id="year"></span> Smart Farmer. All rights reserved.</p>
-      <a href="https://wa.me/265998717254" target="_blank" class="text-limebrand-400 hover:underline inline-flex items-center gap-1.5">
-        <i class="fa-brands fa-whatsapp"></i> +265 998 717 254
-      </a>
+      <a href="https://wa.me/265998717254" target="_blank" rel="noopener" class="text-limebrand-400 font-semibold">+265 998 717 254</a>
     </div>
   </footer>
-
-  <a href="https://wa.me/265998717254?text=Hello%20Smart%20Farmer%2C%20I%20would%20like%20to%20enquire%20about%20machinery%20or%20agribusiness%20consultancy."
-     target="_blank"
-     aria-label="Chat on WhatsApp"
-     class="fixed bottom-5 right-5 z-50 w-14 h-14 bg-[#25D366] hover:bg-[#1ebe5d] text-white rounded-full shadow-xl flex items-center justify-center text-3xl transition transform hover:scale-105">
-    <i class="fa-brands fa-whatsapp"></i>
-  </a>
 
   <script src="app.js"></script>
 </body>
