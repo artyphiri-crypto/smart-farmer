@@ -15,7 +15,7 @@ const machines = [
     category: "Tractors",
     specs: "150 HP • 4WD • Heavy Drawbar & PTO",
     description: "Equipped with dual rear wheels and heavy ballasting. Built for continuous deep tillage, ripping, disk harrowing, and hauling heavy trailers across estates.",
-    image: "https://images.unsplash.com/photo-1592982537447-7440770cbfc9?auto=format&fit=crop&w=800&q=80"
+    image: "https://pin.it/6Mm1GKiqB"
   },
   {
     id: 2,
@@ -23,7 +23,7 @@ const machines = [
     category: "Excavators",
     specs: "20 Ton • Heavy-Duty Bucket • Tracked",
     description: "Ideal for estate dam construction, irrigation canal trenching, bush clearing, rock handling, and access road construction.",
-    image: "https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=800&q=80"
+    image: "https://pin.it/2ICC9Rzwg"
   },
   {
     id: 3,
@@ -31,7 +31,7 @@ const machines = [
     category: "Harvesters",
     specs: "High-Capacity • 10,000L Grain Tank • Multi-Crop Header",
     description: "Equipped for large-scale maize, soy, rice, and wheat harvesting. High throughput, gentle grain threshing, and minimal field loss.",
-    image: "https://images.unsplash.com/photo-1595113316349-9fa4eb24f884?auto=format&fit=crop&w=800&q=80"
+    image: "https://pin.it/3iVm2JZxP"
   },
   {
     id: 4,
@@ -39,7 +39,7 @@ const machines = [
     category: "Planters",
     specs: "6-Row Pneumatic • Variable-Rate Fertiliser Hopper",
     description: "Pneumatic precision planter for uniform seed placement, consistent depth, and integrated fertiliser application in maize, soybeans, and beans.",
-    image: "https://images.unsplash.com/photo-1622383563227-04401ab4e5ea?auto=format&fit=crop&w=800&q=80"
+    image: "assets/images/planter-1.jpg"
   },
   {
     id: 5,
@@ -47,7 +47,7 @@ const machines = [
     category: "Tractors",
     specs: "85 HP • 4WD • Fuel-Efficient Perkins Engine",
     description: "The rugged standard for everyday estate operations. Perfect for ridge forming, boom spraying, planting, and utility farm hauling.",
-    image: "https://images.unsplash.com/photo-1530267981375-f0de937f5f13?auto=format&fit=crop&w=800&q=80"
+    image: "assets/images/tractor-2.jpg"
   },
   {
     id: 6,
@@ -55,7 +55,7 @@ const machines = [
     category: "Excavators",
     specs: "4WD • Front Loader Bucket • Rear Excavator Arm",
     description: "Versatile 2-in-1 heavy machine. Front loader for feed, grain, and aggregate handling; backhoe for drainage, trenching, and foundation works.",
-    image: "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80"
+    image: "assets/images/excavator-2.jpg"
   }
 ];
 
