@@ -15,7 +15,7 @@ const machines = [
     category: "Tractors",
     specs: "150 HP • 4WD • Heavy Drawbar & PTO",
     description: "Equipped with dual rear wheels and heavy ballasting. Built for continuous deep tillage, ripping, disk harrowing, and hauling heavy trailers across estates.",
-    image: "https://pin.it/6Mm1GKiqB"
+    image: "assets/images/tractor-1.jpg"
   },
   {
     id: 2,
@@ -23,7 +23,7 @@ const machines = [
     category: "Excavators",
     specs: "20 Ton • Heavy-Duty Bucket • Tracked",
     description: "Ideal for estate dam construction, irrigation canal trenching, bush clearing, rock handling, and access road construction.",
-    image: "https://pin.it/2ICC9Rzwg"
+    image: "assets/images/excavator-1.jpg"
   },
   {
     id: 3,
@@ -31,7 +31,7 @@ const machines = [
     category: "Harvesters",
     specs: "High-Capacity • 10,000L Grain Tank • Multi-Crop Header",
     description: "Equipped for large-scale maize, soy, rice, and wheat harvesting. High throughput, gentle grain threshing, and minimal field loss.",
-    image: "https://pin.it/3iVm2JZxP"
+    image: "assets/images/harvester-1.jpg"
   },
   {
     id: 4,
